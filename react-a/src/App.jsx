@@ -1,6 +1,6 @@
 import { Routes, Route } from 'react-router-dom'
 import Header from './components/Header'
-import Main from './components/Main'
+import Main from './components/main'
 import Register from './components/Register'
 import Footer from './components/Footer'
 import Home from './components/Home'
